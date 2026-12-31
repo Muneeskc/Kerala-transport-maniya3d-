@@ -1,0 +1,24 @@
+{
+  "name": "malabar-transit-3d",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview",
+    "cap:sync": "npm run build && npx cap sync android",
+    "cap:open": "npx cap open android",
+    "server": "node server/ws-server.js"
+  },
+  "dependencies": {
+    "three": "^0.160.0",
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/screen-orientation": "^6.0.0",
+    "ws": "^8.17.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "@capacitor/cli": "^6.0.0"
+  }
+}

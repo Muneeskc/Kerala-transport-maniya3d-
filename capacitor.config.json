@@ -1,0 +1,13 @@
+{
+  "appId": "com.malabar.transit3d",
+  "appName": "Malabar Transit 3D",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "ScreenOrientation": {
+      "orientation": "landscape"
+    }
+  }
+}
